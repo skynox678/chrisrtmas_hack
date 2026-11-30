@@ -1,0 +1,165 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle, #18213b, #080b16 75%);
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    position: relative;
+    width: 90%;
+    max-width: 650px;
+    padding: 40px 25px;
+    background: rgba(15, 23, 42, 0.95);
+    border: 1px solid #35e0d0;
+    border-radius: 20px;
+    box-shadow: 0 0 30px #13b8aa44;
+}
+
+.tag {
+    color: #35e0d0;
+    letter-spacing: 4px;
+    font-size: 11px;
+}
+
+h1 {
+    color: #35e0d0;
+    font-size: 32px;
+    text-shadow: 0 0 15px #35e0d0;
+}
+
+h2 {
+    color: #35e0d0;
+}
+
+.subtitle {
+    color: #aab4ca;
+}
+
+section {
+    margin-top: 35px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border: 1px solid #35e0d0;
+    border-radius: 8px;
+    background: #080f20;
+    color: white;
+    font-size: 16px;
+    text-align: center;
+}
+
+button {
+    padding: 14px 22px;
+    background: #35e0d0;
+    color: #07121d;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 8px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: white;
+    transform: scale(1.04);
+}
+
+.hidden {
+    display: none !important;
+}
+
+.logout {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #ff5268;
+    color: white;
+    font-size: 11px;
+    padding: 10px 14px;
+}
+
+.logout:hover {
+    background: white;
+    color: #ff5268;
+}
+
+#scrambled-word {
+    font-size: 42px;
+    letter-spacing: 7px;
+}
+
+#feedback, #code-feedback {
+    min-height: 25px;
+    color: #35e0d0;
+}
+
+#secret-code {
+    font-size: 48px;
+    letter-spacing: 10px;
+    color: #ffcf70;
+}
+
+#gift {
+    font-size: 100px;
+    cursor: pointer;
+    display: inline-block;
+    animation: pulse 1.5s infinite;
+}
+
+#final-message h1 {
+    color: #ffcf70;
+    animation: appear 1.2s ease;
+}
+
+.celebration {
+    font-size: 35px;
+    margin-top: 20px;
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    50% {
+        transform: scale(1.12);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@media (max-width: 500px) {
+    .container {
+        padding: 50px 18px 30px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    #scrambled-word {
+        font-size: 32px;
+    }
+}

@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHRISTMAS HACK</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="container">
+
+    <button id="logout-button" class="logout hidden" onclick="logout()">
+        ⏻ LOGOUT
+    </button>
+
+    <div class="tag">CLASSIFIED CHRISTMAS PROJECT</div>
+    <h1>🎄 CHRISTMAS HACK</h1>
+    <p class="subtitle">14 Rätsel. 1 Geheimnis. 1 Geschenk.</p>
+
+    <section id="start-screen">
+        <h2>WÄHLE DEINEN HACKERNAMEN</h2>
+        <p>Bereit für deine Weihnachtsmission?</p>
+        <input id="player-name" type="text" placeholder="Dein Hackername">
+        <button onclick="startGame()">MISSION STARTEN</button>
+    </section>
+
+    <section id="game-screen" class="hidden">
+        <p id="player-display"></p>
+        <p id="progress"></p>
+        <h2 id="scrambled-word"></h2>
+        <input id="answer" type="text" placeholder="Lösung eingeben">
+        <button onclick="checkAnswer()">ANTWORT PRÜFEN</button>
+        <p id="feedback"></p>
+    </section>
+
+    <section id="code-screen" class="hidden">
+        <h2>MISSION ERFÜLLT!</h2>
+        <p>Dein persönlicher Geheimcode:</p>
+        <h1 id="secret-code"></h1>
+        <p>Merke dir deinen Code!</p>
+        <button onclick="showScreen('gift-screen')">
+            ZUM GESCHENK →
+        </button>
+    </section>
+
+    <section id="gift-screen" class="hidden">
+        <h2>🔒 GESCHÜTZTES GESCHENK</h2>
+        <p>Gib deinen persönlichen Geheimcode ein:</p>
+
+        <input id="code-input" type="text" placeholder="GEHEIMCODE">
+        <button onclick="unlockGift()">SCHLOSS ÖFFNEN</button>
+
+        <p id="code-feedback"></p>
+
+        <div id="gift-area" class="hidden">
+            <h2>🔓 ZUGRIFF ERLAUBT</h2>
+            <div id="gift" onclick="openGift()">🎁</div>
+            <p>KLICKE AUF DAS GESCHENK!</p>
+        </div>
+
+        <div id="final-message" class="hidden">
+            <h1>🎄 FROHE WEIHNACHTEN! 🎄</h1>
+            <p>Du hast CHRISTMAS HACK geknackt!</p>
+            <div class="celebration">✨ 🎁 ⭐ 🎄 ⭐ 🎁 ✨</div>
+        </div>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
